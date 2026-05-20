@@ -1,14 +1,14 @@
 package com.pluralsight;
 
-public class BankAccout {
-    //Attributes
+public class BankAccount extends FixedAsset implements Valuable {
+    //Attributes---------------------------------
 
-    //Constructor
+    //Constructor---------------------------------
 
-    //Getters
+    //Getters---------------------------------
 
-    //Setters
+    //Setters---------------------------------
 
-    //smart getters
+    //smart getters---------------------------------
 
 }
