@@ -1,6 +1,6 @@
 package com.pluralsight;
 
-public class Jewlery extends FixedAsset implements Valuable{
+public class Jewlery extends FixedAsset {
     //Attributes---------------------------------
     private double karat;
 

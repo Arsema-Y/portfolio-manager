@@ -1,6 +1,6 @@
 package com.pluralsight;
 
-public class Gold extends FixedAsset implements Valuable {
+public class Gold extends FixedAsset {
     //Attributes---------------------------------
     private double weight;
 

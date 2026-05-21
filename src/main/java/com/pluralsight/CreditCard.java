@@ -1,6 +1,7 @@
 package com.pluralsight;
 
 public class CreditCard extends FixedAsset implements Valuable {
+
     //Attributes---------------------------------
 
     //Constructor---------------------------------
@@ -10,5 +11,9 @@ public class CreditCard extends FixedAsset implements Valuable {
     //Setters---------------------------------
 
     //smart getters---------------------------------
+    @Override
+    public double getValue() {
+        return 0;
+    }
 
 }

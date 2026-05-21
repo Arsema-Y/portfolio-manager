@@ -2,7 +2,7 @@ package com.pluralsight;
 
 import java.time.LocalDateTime;
 
-public class House extends FixedAsset implements Valuable {
+public class House extends FixedAsset {
     //Attributes---------------------------------
 
     private int yearBuilt;
