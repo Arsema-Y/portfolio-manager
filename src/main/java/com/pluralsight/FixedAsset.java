@@ -5,14 +5,18 @@ abstract public class FixedAsset implements Valuable {
     private String name;
     private double marketValue;
 
-    //Constructor
+    //Constructor-----------------------------
 
 
-    //Getters
+    //Getters---------------------------------
+    public String getName() {return name;}
 
-    //Setters
+    public double getMarketValue() {return getValue();}
 
-    //smart getters
+    //Setters---------------------------------
+    public void setName(String name) {this.name = name;}
+
+    //smart getters----------------------------
 
 
 }

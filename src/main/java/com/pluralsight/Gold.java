@@ -6,19 +6,21 @@ public class Gold extends FixedAsset implements Valuable {
 
     //Constructor---------------------------------
 
-    public Gold(String name, double marketValue, double weight) {
+    public Gold(String name, double weight) {
 
         this.weight = weight;
     }
 
 
     //Getters---------------------------------
+    public double getWeight() {return weight;}
 
     //Setters---------------------------------
+    public void setWeight(double weight) {this.weight = weight;}
 
     //smart getters---------------------------------
     static public double calculateValue(double weight){
-        return weight * 50;
+        return weight * 135;
     }
 
     @Override

@@ -14,8 +14,10 @@ public class Jewlery extends FixedAsset implements Valuable{
 
 
     //Getters---------------------------------
+    public double getKarat() {return karat;}
 
     //Setters---------------------------------
+    public void setKarat(double karat) {this.karat = karat;}
 
     //smart getters---------------------------------
     static public double calculateValue(double karat){

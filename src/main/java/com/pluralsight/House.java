@@ -12,7 +12,7 @@ public class House extends FixedAsset implements Valuable {
 
     //Constructor---------------------------------
 
-    public House(String name, double marketValue, int yearBuilt, int sqft, int bedrooms, int condition) {
+    public House(String name, int yearBuilt, int sqft, int bedrooms, int condition) {
 
         this.yearBuilt = yearBuilt;
         this.sqft = sqft;
