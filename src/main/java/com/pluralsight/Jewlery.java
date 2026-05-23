@@ -2,22 +2,22 @@ package com.pluralsight;
 
 public class Jewlery extends FixedAsset implements Valuable{
     //Attributes---------------------------------
-    private double karat;
+    private double carat;
 
 
     //Constructor---------------------------------
 
-    public Jewlery(String name, double karat) {
+    public Jewlery(String name, double carat) {
 
-        this.karat = karat;
+        this.carat = carat;
     }
 
 
     //Getters---------------------------------
-    public double getKarat() {return karat;}
+    public double getCarat() {return carat;}
 
     //Setters---------------------------------
-    public void setKarat(double karat) {this.karat = karat;}
+    public void setCarat(double carat) {this.carat = carat;}
 
     //smart getters---------------------------------
     static public double calculateValue(double karat){
@@ -26,7 +26,7 @@ public class Jewlery extends FixedAsset implements Valuable{
 
     @Override
     public double getValue(){
-        return calculateValue(karat);
+        return calculateValue(carat);
     }
 
 }
